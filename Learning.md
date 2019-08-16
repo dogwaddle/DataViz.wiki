@@ -1,1 +1,1 @@
-## [Airtable to Tableau](Ahttps://github.com/dogwaddle/DataViz/wiki/Airtable-to-Tableau)
+## [Airtable to Tableau](https://github.com/dogwaddle/DataViz/wiki/Airtable-to-Tableau)
