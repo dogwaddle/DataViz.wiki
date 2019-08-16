@@ -2,7 +2,7 @@ Welcome to the DataViz wiki!
 
 ## [Project Ideas](https://github.com/dogwaddle/DataViz/wiki/Project-Ideas)
 
-## [Visualization Concepts](insert)
+## [Visualization Concepts](https://github.com/dogwaddle/DataViz/wiki/Visualization-Ideas)
 
 # Data Science Resources
 ### Videos
