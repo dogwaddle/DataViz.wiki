@@ -4,6 +4,8 @@ Welcome to the DataViz wiki!
 
 ## [Visualization Concepts](https://github.com/dogwaddle/DataViz/wiki/Visualization-Ideas)
 
+## [Learning](https://github.com/dogwaddle/DataViz/wiki/Learning)
+
 # Data Science Resources
 ### Videos
 1. Big Data - Great Courses
