@@ -7,4 +7,9 @@ Welcome to the DataViz wiki!
 1. Big Data - Great Courses
 
 ### Books
-1. 
+1. Presenting Data by Hennessy - iBooks
+2. Interactive Data Visualization - iBooks
+3. Stories that Move Mountains by Sykes - Acrobat
+4. Storytelling w/ Data by nussbaumer - Acrobat
+5. Painting w/ Numbers by Bolten - Acrobat
+6. Data Visualization with Pythong and Javascript by Kyran - Kindle **good one to start with**
