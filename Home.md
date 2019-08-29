@@ -10,6 +10,9 @@ Welcome to the DataViz wiki!
 ### Videos
 1. Big Data - Great Courses
 
+### Online
+1. [The Data Visualization Catalog](https://datavizcatalogue.com/) - Catalog of Different Types of Viz
+
 ### Books
 1. Presenting Data by Hennessy - iBooks
 2. Interactive Data Visualization - iBooks
