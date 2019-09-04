@@ -4,6 +4,9 @@
 
 * visuals help reinforce and cement ideas 
 
+### United States Music History
+* a map of the United States with circles representing the popularity of regional music and then have a slider at the top be the year. Idea behind project is to map the history of music in the US overtime. Start with just this past century. 
+
 
 ***
 
