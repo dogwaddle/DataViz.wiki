@@ -1,4 +1,4 @@
-## Comic Visual Network Graphs
+### Comic Visual Network Graphs
 
 * network graph is to show the connections and mapping. Relationship between ideas.
 
